@@ -1,0 +1,85 @@
+  .admin-body{min-height:100vh;}
+  .admin-tag{color:var(--text-muted);font-weight:500;font-size:0.85rem;}
+  .admin-email{color:var(--text-muted);font-size:0.85rem;}
+  .admin-main{padding:56px 28px 90px;}
+
+  /* ---------- GATES ---------- */
+  .admin-gate{
+    min-height:60vh;display:flex;align-items:center;justify-content:center;
+  }
+  .admin-login-shell{width:min(420px, 100%);}
+  .admin-login-shell code{
+    background:var(--surface-2);border:1px solid var(--border);
+    padding:1px 6px;border-radius:5px;font-family:'JetBrains Mono',monospace;font-size:0.85em;
+  }
+
+  /* ---------- GROWTH STATS ---------- */
+  .stats-grid{
+    display:grid;gap:18px;grid-template-columns:repeat(2,1fr);
+    margin-bottom:28px;
+  }
+  @media(min-width:780px){.stats-grid{grid-template-columns:repeat(4,1fr);}}
+  .growth-card{
+    background:var(--surface);border:1px solid var(--border);
+    border-radius:var(--radius);padding:22px;
+  }
+  .growth-label{color:var(--text-muted);font-size:0.8rem;margin-bottom:10px;}
+  .growth-num{font-family:'Space Grotesk',sans-serif;font-size:2rem;font-weight:700;color:var(--text);}
+  .growth-delta{font-size:0.82rem;margin-top:8px;color:var(--text-muted);}
+  .growth-delta.up{color:#5FBF7A;}
+  .growth-delta.down{color:var(--sec);}
+
+  /* ---------- CHART PANEL ---------- */
+  .chart-panel{
+    background:var(--surface);border:1px solid var(--border);
+    border-radius:var(--radius);padding:26px;
+  }
+  .chart-panel-head{
+    display:flex;align-items:center;justify-content:space-between;
+    flex-wrap:wrap;gap:14px;margin-bottom:20px;
+  }
+  .chart-panel-head h3{font-size:1.1rem;font-family:'Space Grotesk',sans-serif;}
+  .chart-wrap{position:relative;width:100%;}
+
+  /* ---------- TABLE ---------- */
+  .table-toolbar{
+    display:flex;align-items:center;justify-content:space-between;
+    flex-wrap:wrap;gap:14px;margin-bottom:16px;
+  }
+  .bookings-table-wrap{
+    background:var(--surface);border:1px solid var(--border);
+    border-radius:var(--radius);overflow-x:auto;
+  }
+  .bookings-table{width:100%;border-collapse:collapse;font-size:0.88rem;min-width:720px;}
+  .bookings-table th{
+    text-align:left;color:var(--text-muted);font-weight:500;font-size:0.78rem;
+    text-transform:uppercase;letter-spacing:0.03em;
+    padding:14px 16px;border-bottom:1px solid var(--border);
+  }
+  .bookings-table td{
+    padding:14px 16px;border-bottom:1px solid var(--border);vertical-align:top;
+  }
+  .bookings-table tr:last-child td{border-bottom:none;}
+  .bookings-table .ref-cell{font-family:'JetBrains Mono',monospace;color:var(--amber);white-space:nowrap;}
+  .bookings-table .client-name{font-weight:600;}
+  .bookings-table .client-email{display:block;color:var(--text-muted);font-size:0.82rem;margin-top:2px;}
+  .bookings-table .details-preview{
+    display:block;color:var(--text-muted);font-size:0.82rem;margin-top:4px;
+    max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  }
+  .empty-row{text-align:center;color:var(--text-muted);padding:36px 16px !important;}
+
+  .status-pill{
+    display:inline-flex;align-items:center;gap:6px;
+    font-size:0.76rem;padding:4px 10px;border-radius:100px;
+    border:1px solid var(--border);text-transform:capitalize;
+  }
+  .status-pending{border-color:rgba(232,196,104,.4);color:var(--gfx);background:rgba(232,196,104,.08);}
+  .status-confirmed{border-color:rgba(240,147,43,.4);color:var(--amber);background:rgba(240,147,43,.08);}
+  .status-completed{border-color:rgba(95,191,122,.4);color:#5FBF7A;background:rgba(95,191,122,.08);}
+  .status-cancelled{border-color:rgba(225,68,52,.4);color:var(--sec);background:rgba(225,68,52,.08);}
+
+  .status-select{
+    background:var(--surface-2);border:1px solid var(--border);color:var(--text);
+    border-radius:7px;padding:6px 9px;font-family:inherit;font-size:0.8rem;margin-top:6px;
+  }

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZorooTech — Admin Dashboard</title>
+<link rel="icon" href="assets/tiger-head.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body class="admin-body">
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a href="index.html" class="logo">
+        <span class="logo-mark"><img src="zoroo.png" alt="ZorooTech tiger mark"></span>
+        ZorooTech <span class="mono admin-tag">/ admin</span>
+      </a>
+      <div class="nav-actions" id="navActions">
+        <span class="admin-email mono" id="adminEmail" hidden></span>
+        <button type="button" class="btn btn-ghost" id="logoutBtn" hidden>Log out</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap admin-main">
+
+  <!-- LOGIN GATE -->
+  <section class="admin-gate" id="loginGate">
+    <div class="auth-shell admin-login-shell">
+      <span class="eyebrow mono">restricted area</span>
+      <h2 style="font-size:1.5rem;margin-bottom:6px;">Admin sign in</h2>
+      <p style="color:var(--text-muted);margin:0 0 22px;font-size:0.92rem;">Sign in with your ZorooTech admin account to view bookings and growth stats.</p>
+      <form class="auth-form" id="loginForm">
+        <div class="field">
+          <label for="loginEmail">Email</label>
+          <input id="loginEmail" type="email" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" type="password" required autocomplete="current-password">
+        </div>
+        <div class="auth-status" id="loginStatus"></div>
+        <div class="auth-actions">
+          <button type="submit" class="btn btn-primary" id="loginSubmitBtn">Sign in</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- NOT AUTHORIZED -->
+  <section class="admin-gate" id="notAuthorized" hidden>
+    <div class="auth-shell admin-login-shell">
+      <span class="eyebrow mono" style="border-color:rgba(225,68,52,.4);color:var(--sec);background:rgba(225,68,52,.08);">access denied</span>
+      <h2 style="font-size:1.4rem;margin-bottom:6px;">This account isn't an admin</h2>
+      <p style="color:var(--text-muted);margin:0 0 22px;font-size:0.92rem;">You're signed in, but this email hasn't been added to the <code>admins</code> collection in Firestore. Ask an existing admin to add your user ID, or check SETUP.md.</p>
+      <button type="button" class="btn btn-ghost" id="notAuthorizedLogoutBtn">Sign out</button>
+    </div>
+  </section>
+
+  <!-- DASHBOARD -->
+  <section class="admin-dashboard" id="dashboard" hidden>
+
+    <div class="section-head" style="margin-bottom:28px;">
+      <span class="eyebrow mono">overview</span>
+      <h2>Company growth</h2>
+      <p>Booking volume across the site, updated in real time.</p>
+    </div>
+
+    <div class="stats-grid" id="growthStats">
+      <div class="growth-card" data-period="day">
+        <div class="growth-label mono">Today</div>
+        <div class="growth-num" id="statDay">—</div>
+        <div class="growth-delta" id="deltaDay">—</div>
+      </div>
+      <div class="growth-card" data-period="week">
+        <div class="growth-label mono">This week</div>
+        <div class="growth-num" id="statWeek">—</div>
+        <div class="growth-delta" id="deltaWeek">—</div>
+      </div>
+      <div class="growth-card" data-period="month">
+        <div class="growth-label mono">This month</div>
+        <div class="growth-num" id="statMonth">—</div>
+        <div class="growth-delta" id="deltaMonth">—</div>
+      </div>
+      <div class="growth-card" data-period="year">
+        <div class="growth-label mono">This year</div>
+        <div class="growth-num" id="statYear">—</div>
+        <div class="growth-delta" id="deltaYear">—</div>
+      </div>
+    </div>
+
+    <div class="chart-panel">
+      <div class="chart-panel-head">
+        <h3>Bookings over time</h3>
+        <div class="chip-row" id="periodToggle">
+          <button type="button" class="chip mono" data-range="daily" aria-pressed="true">Daily</button>
+          <button type="button" class="chip mono" data-range="weekly" aria-pressed="false">Weekly</button>
+          <button type="button" class="chip mono" data-range="monthly" aria-pressed="false">Monthly</button>
+          <button type="button" class="chip mono" data-range="yearly" aria-pressed="false">Yearly</button>
+        </div>
+      </div>
+      <div class="chart-wrap">
+        <canvas id="growthChart" height="90"></canvas>
+      </div>
+    </div>
+
+    <div class="section-head" style="margin:44px 0 20px;">
+      <span class="eyebrow mono">requests</span>
+      <h2 style="font-size:1.5rem;">Bookings</h2>
+    </div>
+
+    <div class="table-toolbar">
+      <div class="chip-row" id="statusFilter">
+        <button type="button" class="chip mono" data-status="all" aria-pressed="true">All</button>
+        <button type="button" class="chip mono" data-status="pending" aria-pressed="false">Pending</button>
+        <button type="button" class="chip mono" data-status="confirmed" aria-pressed="false">Confirmed</button>
+        <button type="button" class="chip mono" data-status="completed" aria-pressed="false">Completed</button>
+        <button type="button" class="chip mono" data-status="cancelled" aria-pressed="false">Cancelled</button>
+      </div>
+      <span class="form-note" id="bookingCount"></span>
+    </div>
+
+    <div class="bookings-table-wrap">
+      <table class="bookings-table">
+        <thead>
+          <tr>
+            <th>Ref</th>
+            <th>Client</th>
+            <th>Service</th>
+            <th>Start date</th>
+            <th>Submitted</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="bookingsBody">
+          <tr><td colspan="6" class="empty-row">Loading bookings…</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+  </section>
+
+</main>
+
+<script type="module" src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZorooTech — Web Design, Cyber Security &amp; Graphic Design, Booked in Minutes</title>
+<link rel="icon" href="assets/tiger-head.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css?v=20260808-1">
+<script type="module" src="script.js?v=20260808-1"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a href="#top" class="logo">
+        <span class="logo-mark"><img src="zoroo.png" alt="ZorooTech tiger mark"></span>
+        ZorooTech
+      </a>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#testimonials">Clients</a>
+        <a href="#book">Book now</a>
+      </div>
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost account-pill" id="accountPill">Sign in</button>
+        <a href="#book" class="btn btn-primary nav-cta">Book a service</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <div class="wrap" id="top">
+    <section class="hero" style="padding-top:60px;">
+      <div>
+        <span class="eyebrow mono">status: accepting new bookings</span>
+        <h1>Your website, <span class="accent">locked down</span> and looking sharp.</h1>
+        <p class="lede">ZorooTech books web design, cyber security, and graphic design work the way you'd book a table — pick a service, pick a slot, get matched with a specialist within one business day.</p>
+        <div class="hero-actions">
+          <a href="#book" class="btn btn-primary">Book a service</a>
+          <a href="#services" class="btn btn-ghost">See what's included</a>
+        </div>
+      </div>
+
+      <div class="tiger-stage" aria-hidden="true">
+        <div class="stripe-rule"></div>
+        <img src="assets/tiger-full.png" alt="">
+      </div>
+    </section>
+  </div>
+
+  <!-- SERVICES -->
+  <div class="wrap" id="services">
+    <section style="padding-top:0;">
+      <div class="section-head">
+        <span class="eyebrow mono">the lineup</span>
+        <h2>Three services. One booking flow.</h2>
+        <p>Every engagement starts the same way — you tell us the scope, we send a fixed quote, a specialist gets to work. No sales calls required to get a number.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card" data-accent="web">
+          <span class="protocol-tag mono">PROTOCOL: WEB-01</span>
+          <h3>Web Design</h3>
+          <p class="desc">Custom sites and storefronts built to convert, not just to look nice on a laptop.</p>
+          <ul>
+            <li>Responsive design &amp; build</li>
+            <li>CMS setup and content migration</li>
+            <li>Performance and Core Web Vitals tuning</li>
+            <li>Two rounds of revisions included</li>
+          </ul>
+          <div class="service-foot">
+            <div class="price">Prices will be communicated once booked</div>
+            <a href="#book" class="book-link js-book" data-service="web">Book →</a>
+          </div>
+        </article>
+
+        <article class="service-card" data-accent="sec">
+          <span class="protocol-tag mono">PROTOCOL: SEC-02</span>
+          <h3>Cyber Security</h3>
+          <p class="desc">Find the holes before someone else does — sized for teams without a security department.</p>
+          <ul>
+            <li>Vulnerability scan and written report</li>
+            <li>Firewall and access hardening</li>
+            <li>Phishing-readiness check</li>
+            <li>30 days of post-fix monitoring</li>
+          </ul>
+          <div class="service-foot">
+            <div class="price">Prices will be communicated once booked</div>
+            <a href="#book" class="book-link js-book" data-service="sec">Book →</a>
+          </div>
+        </article>
+
+        <article class="service-card" data-accent="gfx">
+          <span class="protocol-tag mono">PROTOCOL: GFX-03</span>
+          <h3>Graphic Design</h3>
+          <p class="desc">Logos, brand systems, and campaign assets that hold up outside a slide deck.</p>
+          <ul>
+            <li>Logo and brand kit</li>
+            <li>Social and ad templates</li>
+            <li>Print-ready export files</li>
+            <li>Unlimited color variants</li>
+          </ul>
+          <div class="service-foot">
+            <div class="price">Prices will be communicated once booked</div>
+            <a href="#book" class="book-link js-book" data-service="gfx">Book →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <!-- STATS -->
+  <div class="wrap">
+    <section style="padding-top:0;">
+      <div class="stats-bar">
+        <div><div class="stat-num">340+</div><div class="stat-label">Projects booked</div></div>
+        <div><div class="stat-num">1,200+</div><div class="stat-label">Vulnerabilities patched</div></div>
+        <div><div class="stat-num">4.9/5</div><div class="stat-label">Average client rating</div></div>
+        <div><div class="stat-num">&lt;2h</div><div class="stat-label">Average quote turnaround</div></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PROCESS -->
+  <div class="wrap" id="process">
+    <section>
+      <div class="section-head">
+        <span class="eyebrow mono">how booking works</span>
+        <h2>Four steps, start to handover.</h2>
+        <p>The same process runs underneath all three services — only the specialist changes.</p>
+      </div>
+      <div class="process-list">
+        <div class="process-item">
+          <div class="process-num mono">01</div>
+          <div><h4>Consult</h4><p>Tell us what you need booked and by when, using the form below.</p></div>
+        </div>
+        <div class="process-item">
+          <div class="process-num mono">02</div>
+          <div><h4>Scope</h4><p>We send a fixed quote and a start date within one business day — no meeting required.</p></div>
+        </div>
+        <div class="process-item">
+          <div class="process-num mono">03</div>
+          <div><h4>Build</h4><p>Your specialist gets to work. You get a shared progress link, not a status-update email chain.</p></div>
+        </div>
+        <div class="process-item">
+          <div class="process-num mono">04</div>
+          <div><h4>Handover</h4><p>Files, credentials, and a walkthrough call — everything you need to run with it on your own.</p></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <div class="wrap" id="testimonials">
+    <section>
+      <div class="section-head">
+        <span class="eyebrow mono">client notes</span>
+        <h2>What it's like to work with us.</h2>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial">
+          <p>"We had a quote within the afternoon and a working site three weeks later. No back-and-forth about scope."</p>
+          <div class="testimonial-who"><strong>Mackenzie S.</strong><span>Founder, Syfer</span></div>
+        </div>
+        <div class="testimonial">
+          <p>"The vulnerability report was the first one our team actually understood without a glossary."</p>
+          <div class="testimonial-who"><strong>Francis O.</strong><span>IT Lead, BRS.</span></div>
+        </div>
+        <div class="testimonial">
+          <p>"Our brand kit finally holds up on packaging, not just on a pitch deck."</p>
+          <div class="testimonial-who"><strong>Imelda N.</strong><span>Marketing, Inshallah Beauty</span></div>
+        </div>
+      </div>
+
+      <div class="client-notes-panel">
+        <div class="section-head" style="margin-bottom:24px;">
+          <span class="eyebrow mono">leave a note</span>
+          <h3>Add your own client note</h3>
+          <p>Share how the experience felt and help future clients know what to expect.</p>
+        </div>
+
+        <form class="client-note-form" id="clientNoteForm">
+          <div class="field-row">
+            <div class="field">
+              <label for="clientName">Your name</label>
+              <input id="clientName" name="clientName" type="text" required maxlength="60" placeholder="Alex R.">
+            </div>
+            <div class="field">
+              <label for="clientRole">Company or role</label>
+              <input id="clientRole" name="clientRole" type="text" maxlength="60" placeholder="Founder, Example Co">
+            </div>
+          </div>
+          <div class="field">
+            <label for="clientComment">Your comment</label>
+            <textarea id="clientComment" name="clientComment" required maxlength="240" placeholder="Tell us about your experience with the business..."></textarea>
+          </div>
+          <div class="submit-row">
+            <button type="submit" class="btn btn-primary">Add note</button>
+            <span class="form-note">Your note will appear below for other visitors to read.</span>
+          </div>
+        </form>
+
+        <div class="client-notes-list" id="clientNotesList" aria-live="polite"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- BOOKING -->
+  <div class="wrap" id="book">
+    <section>
+      <div class="booking-shell">
+        <div>
+          <span class="eyebrow mono">step 01 of 02</span>
+          <h2 style="font-size:1.7rem;">Book a slot</h2>
+          <p style="color:var(--text-muted);margin-top:14px;">Pick a service, tell us the basics, and a specialist will confirm a start date within one business day.</p>
+          <div class="chip-row" id="chipRow">
+            <button type="button" class="chip mono" data-accent="web" aria-pressed="false">WEB-01 · Web Design</button>
+            <button type="button" class="chip mono" data-accent="sec" aria-pressed="false">SEC-02 · Cyber Security</button>
+            <button type="button" class="chip mono" data-accent="gfx" aria-pressed="false">GFX-03 · Graphic Design</button>
+          </div>
+          <p class="form-note" style="margin-top:18px;">Not sure which one? Pick the closest fit — we'll adjust scope during the quote.</p>
+
+          <div class="my-bookings-panel" id="myBookingsPanel" hidden>
+            <h4>Your bookings</h4>
+            <div class="my-bookings-list" id="myBookingsList"></div>
+          </div>
+        </div>
+
+        <div>
+          <form id="bookingForm">
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" required autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required autocomplete="email">
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="company">Company <span style="opacity:.6;">(optional)</span></label>
+                <input id="company" name="company" type="text" autocomplete="organization">
+              </div>
+              <div class="field">
+                <label for="startDate">Preferred start date</label>
+                <input id="startDate" name="startDate" type="date" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="details">Project details</label>
+              <textarea id="details" name="details" required placeholder="What are you looking to get done?"></textarea>
+            </div>
+            <div class="submit-row">
+              <button type="submit" class="btn btn-primary">Request booking</button>
+              <span class="form-note">Your request goes straight to our team — no email app required.</span>
+            </div>
+          </form>
+
+          <div class="confirm-panel" id="confirmPanel">
+            <strong>Booking requested.</strong>
+            <p style="margin:8px 0 0;">Reference <span class="ref" id="refCode"></span> — a specialist will confirm your start date within one business day.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <a href="#top" class="logo">
+        <span class="logo-mark"><img src="zoroo.png" alt="ZorooTech tiger mark"></span>
+        ZorooTech
+      </a>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#testimonials">Clients</a>
+        <a href="#book">Book now</a>
+        <a href="mailto:z.oroocompany@gmail.com">z.oroocompany@gmail.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ZorooTech. All rights reserved.</span>
+      <span>Web design · Cyber security · Graphic design</span>
+    </div>
+  </div>
+</footer>
+
+<!-- AUTH MODAL -->
+<div class="auth-overlay" id="authOverlay" hidden>
+  <div class="auth-panel">
+    <div class="auth-bg" aria-hidden="true"></div>
+    <div class="auth-scrim" aria-hidden="true"></div>
+    <button type="button" class="auth-close" id="authClose" aria-label="Close">✕</button>
+
+    <div class="auth-card-content">
+      <div class="auth-head">
+        <h3 id="authModalTitle">Welcome back</h3>
+        <p id="authModalSub">Sign in to your account</p>
+      </div>
+
+      <!-- SIGN IN -->
+      <form class="auth-form" id="signinForm">
+        <div class="auth-field">
+          <input id="signinEmail" type="email" placeholder="Email address" required autocomplete="email">
+        </div>
+        <div class="auth-field has-toggle">
+          <input id="signinPassword" type="password" placeholder="Password" required autocomplete="current-password">
+          <button type="button" class="pw-toggle" data-target="signinPassword" aria-label="Show password">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8Z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+        </div>
+        <div class="auth-row">
+          <label class="remember-me"><input type="checkbox" id="rememberMe"> Remember me</label>
+          <button type="button" class="link-btn" id="forgotPassword">Forgot password?</button>
+        </div>
+        <div class="auth-status" id="signinStatus"></div>
+        <button type="submit" class="btn-gradient">Sign In</button>
+      </form>
+
+      <!-- SIGN UP -->
+      <form class="auth-form" id="signupForm" hidden>
+        <div class="auth-field">
+          <input id="signupName" type="text" placeholder="Full name" required autocomplete="name">
+        </div>
+        <div class="auth-field">
+          <input id="signupEmail" type="email" placeholder="Email address" required autocomplete="email">
+        </div>
+        <div class="auth-field has-toggle">
+          <input id="signupPassword" type="password" placeholder="Password" required minlength="6" autocomplete="new-password">
+          <button type="button" class="pw-toggle" data-target="signupPassword" aria-label="Show password">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8Z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+        </div>
+        <div class="auth-status" id="signupStatus"></div>
+        <button type="submit" class="btn-gradient">Create account</button>
+      </form>
+
+      <div class="auth-divider">or continue with</div>
+
+      <button type="button" class="btn-google" id="googleSignIn">
+        <svg viewBox="0 0 24 24"><path fill="#4285F4" d="M23.52 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.47c-.28 1.5-1.13 2.78-2.4 3.63v3.02h3.88c2.27-2.09 3.57-5.17 3.57-8.84Z"/><path fill="#34A853" d="M12 24c3.24 0 5.96-1.07 7.95-2.9l-3.88-3.02c-1.08.72-2.45 1.15-4.07 1.15-3.13 0-5.78-2.11-6.73-4.96H1.26v3.11C3.24 21.3 7.28 24 12 24Z"/><path fill="#FBBC05" d="M5.27 14.27a7.2 7.2 0 0 1 0-4.54v-3.1H1.26a12 12 0 0 0 0 10.75l4.01-3.11Z"/><path fill="#EA4335" d="M12 4.77c1.77 0 3.35.61 4.6 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0 7.28 0 3.24 2.7 1.26 6.63l4.01 3.1C6.22 6.88 8.87 4.77 12 4.77Z"/></svg>
+        Google
+      </button>
+
+      <button type="button" class="guest-link" id="guestContinue">Continue as guest</button>
+
+      <p class="auth-switch">
+        <span id="authSwitchText">Don't have an account?</span>
+        <button type="button" id="authSwitchBtn">Sign up</button>
+      </p>
+      <p class="auth-switch alt-signin">
+        <span>Already signed up?</span>
+        <button type="button" class="inline-login" id="inlineLoginBtn">Sign in</button>
+      </p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
